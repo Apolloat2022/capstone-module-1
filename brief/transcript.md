@@ -1,8 +1,8 @@
 # Discovery Call: Delta-Grid Energy
 
-**Client:** Delta-Grid Energy, regulated electricity distributor, tri-state service area
-**Call length:** 52 minutes
-**Recorded:** Tuesday, 09:30
+- **Client:** Delta-Grid Energy, regulated electricity distributor, tri-state service area
+- **Call length:** 52 minutes
+- **Recorded:** Tuesday, 09:30
 
 **Attendees**
 - Sarah Okonjo, Product Lead, Delta-Grid
